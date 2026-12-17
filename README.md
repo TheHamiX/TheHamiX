@@ -72,20 +72,6 @@
 
 ---
 
-<h3 align="center">☕ Support my work</h3>
-
-<p align="center">
-  If you find my projects useful, you can buy me a coffee. Your support helps me keep building and maintaining free and open-source software.
-</p>
-
-<p align="center">
-  <a href="https://buymeacoffee.com/thehamix" target="_blank">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-thehamix-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
-  </a>
-</p>
-
----
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9ff,50:2575fc,100:6a11cb&height=120&section=footer" width="100%" />
 </div>
