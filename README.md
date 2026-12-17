@@ -46,9 +46,6 @@
 <a href="https://github.com/TheHamiX/RUSQL">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=TheHamiX&repo=RUSQL&theme=tokyonight&hide_border=true" />
 </a>
-<a href="https://github.com/TheHamiX/SarbaziX">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=TheHamiX&repo=SarbaziX&theme=tokyonight&hide_border=true" />
-</a>
 <a href="https://github.com/TheHamiX/AppForge">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=TheHamiX&repo=AppForge&theme=tokyonight&hide_border=true" />
 </a>
