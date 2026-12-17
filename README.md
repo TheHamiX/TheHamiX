@@ -72,6 +72,19 @@
 
 ---
 
+<h3 align="center">☕ Support my work</h3>
+
+<p align="center">
+  If you find my projects useful, you can support me with crypto. Thank you!
+</p>
+
+<p align="center">
+  <b>BNB Smart Chain (BEP20)</b><br/>
+  <code>0xAA1Ecc4985f8b5060116E1438014B3fe4640d3Be</code>
+</p>
+
+---
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9ff,50:2575fc,100:6a11cb&height=120&section=footer" width="100%" />
 </div>
